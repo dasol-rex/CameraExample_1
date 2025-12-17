@@ -1,0 +1,22 @@
+[
+{
+  "directory": "/home/rex/test/example1/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++-13  -I/home/rex/test/example1/include -isystem /usr/include/pango-1.0 -isystem /usr/include/fribidi -isystem /usr/include/harfbuzz -isystem /usr/include/cairo -isystem /usr/include/glib-2.0 -isystem /usr/lib/aarch64-linux-gnu/glib-2.0/include -isystem /usr/include/pixman-1 -isystem /usr/include/uuid -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/CameraProject.dir/src/main.cpp.o -c /home/rex/test/example1/src/main.cpp",
+  "file": "/home/rex/test/example1/src/main.cpp"
+},
+{
+  "directory": "/home/rex/test/example1/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++-13  -I/home/rex/test/example1/include -isystem /usr/include/pango-1.0 -isystem /usr/include/fribidi -isystem /usr/include/harfbuzz -isystem /usr/include/cairo -isystem /usr/include/glib-2.0 -isystem /usr/lib/aarch64-linux-gnu/glib-2.0/include -isystem /usr/include/pixman-1 -isystem /usr/include/uuid -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/CameraProject.dir/src/LedSender.cpp.o -c /home/rex/test/example1/src/LedSender.cpp",
+  "file": "/home/rex/test/example1/src/LedSender.cpp"
+},
+{
+  "directory": "/home/rex/test/example1/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++-13  -I/home/rex/test/example1/include -isystem /usr/include/pango-1.0 -isystem /usr/include/fribidi -isystem /usr/include/harfbuzz -isystem /usr/include/cairo -isystem /usr/include/glib-2.0 -isystem /usr/lib/aarch64-linux-gnu/glib-2.0/include -isystem /usr/include/pixman-1 -isystem /usr/include/uuid -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/CameraProject.dir/src/RtspReceiver.cpp.o -c /home/rex/test/example1/src/RtspReceiver.cpp",
+  "file": "/home/rex/test/example1/src/RtspReceiver.cpp"
+},
+{
+  "directory": "/home/rex/test/example1/build",
+  "command": "/usr/bin/aarch64-linux-gnu-g++-13  -I/home/rex/test/example1/include -isystem /usr/include/pango-1.0 -isystem /usr/include/fribidi -isystem /usr/include/harfbuzz -isystem /usr/include/cairo -isystem /usr/include/glib-2.0 -isystem /usr/lib/aarch64-linux-gnu/glib-2.0/include -isystem /usr/include/pixman-1 -isystem /usr/include/uuid -isystem /usr/include/freetype2 -isystem /usr/include/libpng16 -isystem /usr/include/opencv4 -g -std=gnu++17 -o CMakeFiles/CameraProject.dir/src/ImageEncoder.cpp.o -c /home/rex/test/example1/src/ImageEncoder.cpp",
+  "file": "/home/rex/test/example1/src/ImageEncoder.cpp"
+}
+]

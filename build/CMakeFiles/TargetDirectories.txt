@@ -1,0 +1,3 @@
+/home/rex/test/example1/build/CMakeFiles/CameraProject.dir
+/home/rex/test/example1/build/CMakeFiles/edit_cache.dir
+/home/rex/test/example1/build/CMakeFiles/rebuild_cache.dir
