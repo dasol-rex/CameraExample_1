@@ -121,8 +121,8 @@ bool LedSender::sendImage(const std::vector<uint8_t>& imageBytes,
 
         // 🔥 ACK watchdog (예: 5초)
         auto now = std::chrono::steady_clock::now();
-        if (now - lastAckTime_ > std::chrono::seconds(5)) {
-            std::cerr << "[LED] ACK timeout (5s), reconnect\n";
+        if (now - lastAckTime_ > std::chrono::seconds(2)) {
+            std::cerr << "[LED] ACK timeout 2(s), reconnect\n";
             close();
             return false;   // 상위에서 재연결 로직 타게 됨
         }

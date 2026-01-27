@@ -19,7 +19,7 @@ bool ImageEncoder::encode(const cv::Mat& input,
 
 }
 //전광판으로 보내는 진짜 이미지 데이터 정보 
-bool loadFile(const std::string& path, std::vector<uint8_t>& out) {
+bool ImageEncoder::loadFile(const std::string& path, std::vector<uint8_t>& out) {
     std::ifstream ifs(path, std::ios::binary);
     if (!ifs) return false;
 

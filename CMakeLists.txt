@@ -21,6 +21,8 @@ add_executable(CameraProject
     src/LedSender.cpp
     src/RtspReceiver.cpp
     src/ImageEncoder.cpp
+    src/LedController.cpp
+    src/SystemManager.cpp
 )
 
 # 3. 헤더 경로 설정

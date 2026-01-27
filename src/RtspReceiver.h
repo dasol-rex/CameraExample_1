@@ -30,6 +30,8 @@ private:
 
     std::thread th_;
     std::atomic<bool> running_{false};
+    std::atomic<bool> closeReq_{false};   // ★ 클래스 멤버로!
+
 
     std::mutex m_;
     cv::Mat latest_;
